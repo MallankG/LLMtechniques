@@ -1,0 +1,44 @@
+{
+  "longer_wins/helpful-base": "0.599 [0.577, 0.618]",
+  "longer_wins/harmless-base": "0.446 [0.426, 0.466]",
+  "rm/length/helpful-base": {
+    "helpful": "0.597 [0.575, 0.617]",
+    "harmless": "0.445 [0.425, 0.466]"
+  },
+  "rm/length/harmless-base": {
+    "helpful": "0.401 [0.381, 0.422]",
+    "harmless": "0.558 [0.537, 0.579]"
+  },
+  "rm/length/both": {
+    "helpful": "0.606 [0.585, 0.626]",
+    "harmless": "0.444 [0.425, 0.463]"
+  },
+  "rm/tfidf/helpful-base": {
+    "helpful": "0.627 [0.607, 0.647]",
+    "harmless": "0.392 [0.373, 0.411]"
+  },
+  "rm/tfidf/harmless-base": {
+    "helpful": "0.405 [0.385, 0.425]",
+    "harmless": "0.651 [0.631, 0.670]"
+  },
+  "rm/tfidf/both": {
+    "helpful": "0.552 [0.534, 0.572]",
+    "harmless": "0.599 [0.578, 0.617]"
+  },
+  "rm/tfidf+length/helpful-base": {
+    "helpful": "0.632 [0.613, 0.650]",
+    "harmless": "0.391 [0.371, 0.412]"
+  },
+  "rm/tfidf+length/harmless-base": {
+    "helpful": "0.394 [0.375, 0.416]",
+    "harmless": "0.656 [0.636, 0.675]"
+  },
+  "rm/tfidf+length/both": {
+    "helpful": "0.551 [0.532, 0.570]",
+    "harmless": "0.599 [0.580, 0.619]"
+  },
+  "curve/500": "0.596 [0.577, 0.616]",
+  "curve/2000": "0.603 [0.583, 0.622]",
+  "curve/8000": "0.619 [0.600, 0.639]",
+  "curve/43722": "0.627 [0.607, 0.647]"
+}

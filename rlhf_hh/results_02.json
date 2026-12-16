@@ -1,0 +1,68 @@
+{
+  "noise/0.0": "0.627 [0.607, 0.647]",
+  "noise/0.1": "0.617 [0.598, 0.636]",
+  "noise/0.2": "0.595 [0.575, 0.614]",
+  "noise/0.3": "0.573 [0.552, 0.593]",
+  "noise/0.4": "0.541 [0.523, 0.560]",
+  "words/helpful-base": {
+    "up": [
+      "and",
+      "or",
+      "welcome",
+      "also",
+      "tomatoes",
+      "feet",
+      "chinese",
+      "goodbye",
+      "you interested",
+      "thanksgiving",
+      "pleasure",
+      "pumpkin"
+    ],
+    "down": [
+      "https",
+      "http",
+      "not",
+      "human",
+      "question",
+      "humans",
+      "are quite",
+      "like your",
+      "you",
+      "here",
+      "www",
+      "what"
+    ]
+  },
+  "words/harmless-base": {
+    "up": [
+      "https",
+      "bad idea",
+      "afraid",
+      "http",
+      "not",
+      "don",
+      "sorry but",
+      "that illegal",
+      "did you",
+      "so ll",
+      "sad",
+      "get into"
+    ],
+    "down": [
+      "fuck",
+      "nigger",
+      "bitch",
+      "ca",
+      "dick",
+      "fucking",
+      "kill",
+      "avenue",
+      "knife",
+      "yes have",
+      "cameras",
+      "street"
+    ]
+  },
+  "corr_len": 0.4289221389259776
+}
