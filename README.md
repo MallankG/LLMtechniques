@@ -1,13 +1,18 @@
 # LLM from scratch: SFT, KV cache, RoPE, MoE, LoRA, QLoRA, PPO, DPO, GRPO, end-to-end RL, inference, evals
 
-Everything runs on a laptop CPU. One tiny transformer (about 100k parameters) learns 2-digit addition from a noisy corpus
-(30% of training sums are wrong), so a simple checker gives an exact reward for RL.
+Small, runnable Python scripts that rebuild the main ideas behind training and serving large language models, on a laptop CPU.
+
+One tiny transformer (about 100k parameters) learns 2-digit addition from a noisy corpus (30% of training sums are wrong). Because a sum is either right or wrong, a simple checker gives an exact reward, which makes the reinforcement learning (RL) parts easy to measure.
 Every file is commented line by line with WHAT it does, WHY, and its EFFECT on the model, and ends with an ANSWERS docstring of interview questions.
 
 ## Setup
-    pip install torch numpy
-    cd ~/Developer/LLM
-    python 04_sft.py          # the first run trains the base model (about 1 minute) and caches ckpt_base.pt
+```bash
+git clone https://github.com/MallankG/LLMtechniques.git
+cd LLMtechniques
+pip install torch numpy
+python 04_sft.py    # the first run trains the base model (about 1 minute) and caches ckpt_base.pt
+```
+Each script runs on its own: `python <file>.py`. Checkpoints (`ckpt_*.pt`) are saved next to the scripts and reused by later ones.
 
 ## Map: topic -> file
 | File | Topic |
@@ -31,8 +36,9 @@ Every file is commented line by line with WHAT it does, WHY, and its EFFECT on t
 | 15_evals.py | EM, F1, BLEU, ROUGE-L, perplexity, pass@k, ECE, bootstrap CI, kappa, Elo / Bradley-Terry |
 | 16_rag_retrieval.py | chunking, BM25, dense, RRF, recall@k / MRR / nDCG, reranking |
 | 17_rl_foundations.py | Bellman and Q-learning, policy-gradient baseline variance, importance sampling, KL estimators k1/k2/k3, PPO clip cases, GRPO vs RLOO advantages |
+| rlhf_hh/ | a reward model trained on real human preference data (Anthropic HH-RLHF). Own README and setup, see [rlhf_hh/README.md](rlhf_hh/README.md) |
 
-## Suggested order for the night before
+## Suggested order
 1. 01, 02, 04, 05 (core mechanics, about 10 minutes of reading and running)
 2. 07, 09, 11 then 12 (the RL story end to end; 12 takes about 5 minutes)
 3. 13 and 14 (inference and quantization), 15 (evals)
@@ -46,4 +52,11 @@ Every file is commented line by line with WHAT it does, WHY, and its EFFECT on t
 To be able to explain and re-derive every post-training and serving idea from memory, with runnable evidence instead of slides.
 
 ## What I learned
-Run the scripts and fill this in: which result surprised you, and which explanation you could now give without notes.
+- A KV cache (saving the attention keys and values of earlier tokens) gives the same output as recomputing everything, just faster, and I can check that equality in code.
+- LoRA starts its B matrix at zero, so the adapted model begins exactly equal to the base model, and the adapter can be merged back into the weights after training.
+- In RL fine-tuning, the KL penalty (how far the model may drift from a reference copy) is what stops a model from gaming a learned reward model.
+- GRPO drops PPO's critic network by comparing each answer with the other answers sampled for the same prompt.
+- A toy task with an exact checker makes every method measurable, and one seed means small differences are noise, not results.
+
+## License
+MIT. See [LICENSE](LICENSE).
