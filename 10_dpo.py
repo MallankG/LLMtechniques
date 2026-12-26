@@ -10,7 +10,6 @@ DERIVATION (say it on a whiteboard)
       P(y_w beats y_l) = sigmoid( beta*[ log pi/pi_ref (y_w) - log pi/pi_ref (y_l) ] )
   Loss = - log of that.  => a plain classification loss on log-ratios.
 """
-import copy
 import torch
 import torch.nn.functional as F
 import common

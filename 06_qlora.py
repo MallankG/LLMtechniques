@@ -14,7 +14,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 from torch.distributions import Normal
 import common
-from common import PROMPT_LEN, VOCAB_SIZE, make_dataset, sample_accuracy
+from common import sample_accuracy
 from importlib import import_module
 
 lora = import_module("05_lora")                           # reuse LoRALinear and training helpers

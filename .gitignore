@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model checkpoints the scripts cache on first run (ckpt_base.pt, ckpt_sft.pt, ckpt_rm.pt)
+ckpt_*.pt
+
+# HH-RLHF data downloaded by rlhf_hh/common.py
+rlhf_hh/data/
+
+# OS
+.DS_Store
