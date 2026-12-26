@@ -13,7 +13,7 @@ import math
 import random
 import torch
 import common
-from common import PROMPT_LEN, RESP_LEN, VOCAB_SIZE, make_dataset, reward_exact, itos, EOS
+from common import PROMPT_LEN, RESP_LEN, VOCAB_SIZE, make_dataset, reward_exact, EOS
 from tiny_gpt import generate
 
 common.set_seed(0)

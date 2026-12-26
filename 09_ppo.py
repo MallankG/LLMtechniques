@@ -17,7 +17,6 @@ One PPO iteration:
 import copy
 import torch
 import torch.nn as nn
-import torch.nn.functional as F
 import common
 from common import PROMPT_LEN, RESP_LEN, make_dataset, reward_exact, sample_accuracy
 from tiny_gpt import generate

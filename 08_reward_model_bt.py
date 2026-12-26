@@ -12,7 +12,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 import common
-from common import PROMPT_LEN, RESP_LEN, make_dataset, reward_exact, sample_accuracy
+from common import RESP_LEN, make_dataset, reward_exact
 from tiny_gpt import generate
 
 RM_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ckpt_rm.pt")
