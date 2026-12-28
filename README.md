@@ -5,6 +5,10 @@ Small, runnable Python scripts that rebuild the main ideas behind training and s
 One tiny transformer (about 100k parameters) learns 2-digit addition from a noisy corpus (30% of training sums are wrong). Because a sum is either right or wrong, a simple checker gives an exact reward, which makes the reinforcement learning (RL) parts easy to measure.
 Every file is commented line by line with WHAT it does, WHY, and its EFFECT on the model, and ends with an ANSWERS docstring of interview questions.
 
+Real output from the first half of `17_rl_foundations.py`:
+
+![Terminal output: value iteration matching Q-learning, a baseline cutting gradient variance from 3.61 to 0.88, and importance sampling losing useful samples as the policy moves](docs/images/rl-foundations-output.png)
+
 ## Setup
 ```bash
 git clone https://github.com/MallankG/LLMtechniques.git
